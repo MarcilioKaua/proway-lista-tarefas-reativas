@@ -1,0 +1,15 @@
+<h2>Lista de Tarefas</h2>
+
+<div class="input-container">
+    <input type="text" [(ngModel)]="novaTarefa" placeholder="Digite uma Tarefa" />
+    <button (click)="adicionarTarefa()">Adicionar</button>
+</div>
+
+<p>Pendentes: {{ tarefasPendentes() }}</p>
+
+<app-tarefa 
+    *ngFor="let t of tarefas()" 
+    [tarefa] ="t" 
+    (marcarConcluida)="alterarConcluida($event)"
+    (removerTarefa)="removerTarefa($event)"
+></app-tarefa>

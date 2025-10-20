@@ -1,0 +1,55 @@
+.tarefa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border: 1px solid #e0e0e0;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.tarefa:hover {
+  background: #f2f2f2;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #000;
+  cursor: pointer;
+}
+
+span {
+  flex: 1;
+  margin-left: 10px;
+  font-size: 15px;
+  color: #222;
+}
+
+span.concluida {
+  text-decoration: line-through;
+  color: #888;
+}
+
+button {
+  background: transparent;
+  color: #000;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+button:active {
+  transform: scale(0.95);
+}

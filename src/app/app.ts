@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { ListaTarefas } from "./components/lista-tarefas/lista-tarefas";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ListaTarefas],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

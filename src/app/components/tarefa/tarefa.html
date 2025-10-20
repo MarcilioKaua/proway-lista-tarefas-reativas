@@ -1,0 +1,5 @@
+<div class="tarefa">
+    <input type="checkbox" [checked]="tarefa().concluida" (change)="alterarConcluida()">
+    <span [class.concluida]="tarefa().concluida">{{ tarefa().titulo }}</span>
+    <button (click)="removerTarefa.emit(tarefa().id)">Remover</button>
+</div>
